@@ -1,0 +1,361 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Novelle | Story Discovery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header-shell">
+    <div class="header-inner">
+      <div class="primary-nav">
+        <nav aria-label="Primary navigation">
+          <ul class="nav-list">
+            <span class="nav-indicator" aria-hidden="true"></span>
+            <li class="nav-item"><button type="button" class="nav-button" data-target="home">Home</button></li>
+            <li class="nav-item"><button type="button" class="nav-button" data-target="browse">Browse</button></li>
+            <li class="nav-item"><button type="button" class="nav-button" data-target="discover">Discover</button></li>
+            <li class="nav-item"><button type="button" class="nav-button" data-target="cart">Cart</button></li>
+            <li class="nav-item"><button type="button" class="nav-button" data-target="account">Account</button></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="menu-shell">
+        <button class="menu-toggle" aria-expanded="false" aria-controls="drawer-menu" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+        <aside id="drawer-menu" class="drawer-menu" role="menu" aria-label="Menu options">
+          <ul class="drawer-list">
+            <li><a class="drawer-link" href="#" role="menuitem" data-target="order-history">Order History</a></li>
+            <li><a class="drawer-link" href="#" role="menuitem" data-target="help-center">Help Center</a></li>
+            <li><a class="drawer-link" href="#" role="menuitem" data-target="settings">Settings</a></li>
+            <li><a class="drawer-link" href="#" role="menuitem" data-target="about">About</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="page-panel" data-page="home" aria-labelledby="home-title">
+      <div class="panel-inner home-page-shell">
+        <div class="home-hero-section">
+          <h1 id="home-title">Novelle</h1>
+          <p id="home-caption">Every Story Begins Here</p>
+        </div>
+        <footer class="site-footer site-footer--home" aria-label="Homepage footer">
+          <div class="site-footer__inner">
+            <div class="site-footer__brand">
+              <h2>Novelle</h2>
+              <p>Every Story Begins Here.</p>
+            </div>
+            <nav class="site-footer__links" aria-label="Homepage footer navigation">
+              <a href="#">About</a>
+              <a href="#">Help</a>
+              <a href="#">Privacy</a>
+              <a href="#">Contact</a>
+            </nav>
+            <p class="site-footer__copyright">© 2026 Novelle. All rights reserved.</p>
+          </div>
+        </footer>
+      </div>
+    </section>
+    <section class="page-panel active" data-page="browse" aria-labelledby="browse-title">
+      <div class="panel-inner browse-shell">
+        <div class="browse-view"></div>
+      </div>
+    </section>
+    <section class="page-panel" data-page="discover" aria-labelledby="discover-title">
+      <div class="panel-inner discover-shell">
+        <div class="discover-heading">
+          <h2 id="discover-title">Discover</h2>
+          <p>Explore books like discovering a new favorite chapter.</p>
+        </div>
+        <div class="discover-search-panel">
+          <form class="discover-search-form" id="discover-search-form">
+            <label class="discover-search-label" for="discover-search-input">Search by genre</label>
+            <div class="discover-search-controls">
+              <input id="discover-search-input" name="genre" type="text" placeholder="Romance, Fantasy, Mystery, Thriller, Adventure, Etc." autocomplete="off">
+              <button type="submit" class="discover-search-button">Search</button>
+            </div>
+          </form>
+          <div id="discover-search-results" class="discover-search-results" aria-live="polite"></div>
+        </div>
+        <div class="discover-scroll" role="list" aria-label="Discovery categories">
+          <article class="category-panel" role="listitem">
+            <h3>Hidden Gems</h3>
+            <div class="story-list">
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Nightfall Archive</strong><span>Undiscovered sci-fi</span></div></div>
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Echoes of Dawn</strong><span>Limited release</span></div></div>
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Violet City</strong><span>Experimental prose</span></div></div>
+            </div>
+            <button class="more-button" type="button">More</button>
+          </article>
+          <article class="category-panel" role="listitem">
+            <h3>Staff Picks</h3>
+            <div class="story-list">
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Bright Horizon</strong><span>Editor's favorite</span></div></div>
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Crimson Alchemy</strong><span>Magic realism</span></div></div>
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Paper Lantern</strong><span>Heartfelt drama</span></div></div>
+            </div>
+            <button class="more-button" type="button">More</button>
+          </article>
+          <article class="category-panel" role="listitem">
+            <h3>Trending</h3>
+            <div class="story-list">
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Orbit Shift</strong><span>Trending now</span></div></div>
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Velvet Fog</strong><span>Community buzz</span></div></div>
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Lunar Atlas</strong><span>New release</span></div></div>
+            </div>
+            <button class="more-button" type="button">More</button>
+          </article>
+          <article class="category-panel" role="listitem">
+            <h3>Around The World</h3>
+            <div class="story-list">
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Atlas of Stars</strong><span>Global fiction</span></div></div>
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Harbor of Stories</strong><span>Travel tales</span></div></div>
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Cascade Nights</strong><span>Cultural journey</span></div></div>
+            </div>
+            <button class="more-button" type="button">More</button>
+          </article>
+          <article class="category-panel" role="listitem">
+            <h3>New Releases</h3>
+            <div class="story-list">
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Radiant Shade</strong><span>Just published</span></div></div>
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Glassbound</strong><span>Fresh arrival</span></div></div>
+              <div class="story-card"><div class="story-thumb"></div><div class="story-meta"><strong>Silent Orbit</strong><span>Hot release</span></div></div>
+            </div>
+            <button class="more-button" type="button">More</button>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="page-panel" data-page="cart" aria-labelledby="cart-title">
+      <div class="panel-inner cart-shell">
+        <section class="cart-panel" aria-label="Cart items">
+          <h2 id="cart-title">Your Cart</h2>
+          <div class="cart-items" aria-live="polite"></div>
+        </section>
+        <aside class="sidebar-panel" aria-labelledby="summary-title">
+          <h2 id="summary-title">Order Summary</h2>
+          <form id="coupon-form" class="cart-summary" aria-label="Coupon section">
+            <div class="field-group">
+              <label for="coupon-code">Coupon code</label>
+              <input id="coupon-code" name="coupon" type="text" placeholder="Enter code" autocomplete="off">
+            </div>
+            <button type="submit" class="apply-button">Apply</button>
+            <div id="coupon-slot" aria-live="polite" aria-atomic="true"><p id="coupon-message"></p></div>
+          </form>
+          <div id="coupon-gap" aria-hidden="true"></div>
+          <div class="cart-summary">
+            <div class="field-group">
+              <label>Delivery options</label>
+              <div class="options-panel">
+                <div class="segmented-control" role="tablist" aria-label="Delivery options">
+                  <button type="button" class="segment selected" data-delivery="delivery" aria-pressed="true">Delivery</button>
+                  <button type="button" class="segment" data-delivery="pickup" aria-pressed="false">Self Pickup</button>
+                  <span class="segment-active-indicator" aria-hidden="true"></span>
+                </div>
+              </div>
+            </div>
+            <div class="summary-row"><span>Subtotal</span><strong data-subtotal>RM0.00</strong></div>
+            <div class="summary-row"><span>Delivery fee</span><strong data-delivery-fee>RM0.00</strong></div>
+            <div class="summary-row" data-discount-row hidden>
+              <span data-discount-label>Discount</span>
+              <strong data-discount>-RM0.00</strong>
+            </div>
+            <div class="summary-row"><span>Total payable</span><strong data-total>RM0.00</strong></div>
+            <button type="button" class="checkout-button">Proceed to Checkout</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+    <section class="page-panel" data-page="order-history" aria-labelledby="order-history-title">
+      <div class="panel-inner account-shell">
+        <section class="account-card">
+          <h2 id="order-history-title">Order History</h2>
+          <p>Review your previous orders and revisit the books that shaped your adventures.</p>
+          <div class="account-form">
+            <div class="info-row order-history-row">
+              <div class="info-field">
+                <div class="order-history-shell">
+                  <div id="order-history-list" class="order-history-list" aria-live="polite"></div>
+                  <button type="button" id="clear-history-button" class="clear-history-button" aria-label="Clear order history">
+                    <svg class="clear-history-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M3 6h18" />
+                      <path d="M8 6V4h8v2" />
+                      <path d="M10 11v6" />
+                      <path d="M14 11v6" />
+                      <path d="M5 6l1 14h12l1-14" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+    <section class="page-panel" data-page="help-center" aria-labelledby="help-center-title">
+      <div class="panel-inner account-shell">
+        <section class="account-card">
+          <h2 id="help-center-title">Help Center</h2>
+          <p>Find answers about your account, orders, and reading experience.</p>
+          <div class="account-form">
+            <div class="info-row">
+              <div class="info-field">
+                <label>How can we help?</label>
+                <p>Visit our support guides or open a ticket for personalized assistance.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+    <section class="page-panel" data-page="settings" aria-labelledby="settings-title">
+      <div class="panel-inner account-shell">
+        <section class="account-card">
+          <h2 id="settings-title">Settings</h2>
+          <p>Manage preferences for your reading experience and account security.</p>
+          <div class="account-form">
+            <div class="info-row">
+              <div class="info-field">
+                <label>Preferences</label>
+                <p>Update notification settings and personalization options in one place.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+    <section class="page-panel" data-page="about" aria-labelledby="about-title">
+      <div class="panel-inner account-shell">
+        <section class="account-card">
+          <h2 id="about-title">About</h2>
+          <p>Learn more about Novelle and our mission to bring stories to life.</p>
+          <div class="account-form">
+            <div class="info-row">
+              <div class="info-field">
+                <label>About Novelle</label>
+                <p>Novelle is a modern, minimalist online bookstore designed to create a curated and immersive reading experience. It features mood-based discovery, genre browsing, and personalized book collections, allowing users to explore stories in a more emotional and intuitive way. With a clean dark-themed interface, smooth interactions, and a premium aesthetic, Novelle focuses on making book discovery feel like finding your next favorite story rather than just browsing a catalog.</p>
+                <p>Created by Mohammed Danish (0368902) & Clarence R. Davidson (0392745)</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+    <section class="page-panel" data-page="account" aria-labelledby="account-title">
+      <div class="panel-inner account-shell">
+        <section class="account-card" data-section="basic-profile" aria-labelledby="basic-info-title">
+          <h2 id="basic-info-title">Basic Information</h2>
+          <div class="profile-row">
+            <div class="profile-avatar" aria-hidden="true">
+              <svg class="avatar-icon" viewBox="0 0 32 32" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="16" cy="10" r="5"></circle>
+                <path d="M5 27c0-6.075 4.925-11 11-11s11 4.925 11 11"></path>
+              </svg>
+            </div>
+            <div class="profile-actions">
+              <button type="button">Upload New Picture</button>
+              <button type="button">Remove</button>
+            </div>
+          </div>
+          <div class="account-form">
+            <div class="info-row">
+              <div class="info-field">
+                <label for="name">Name</label>
+                <input id="name" type="text" value="Random" readonly>
+              </div>
+              <button type="button" class="info-action">Edit <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg></button>
+            </div>
+            <div class="info-row">
+              <div class="info-field">
+                <label for="dob">Date of Birth</label>
+                <input id="dob" type="date" value="1992-05-18" readonly>
+              </div>
+              <button type="button" class="info-action">Edit <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg></button>
+            </div>
+            <div class="info-row">
+              <div class="info-field">
+                <label for="gender">Gender</label>
+                <input id="gender" type="text" value="Male" readonly>
+              </div>
+              <button type="button" class="info-action">Edit <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg></button>
+            </div>
+            <div class="info-row">
+              <div class="info-field">
+                <label for="email">Email</label>
+                <input id="email" type="email" value="random@example.com" readonly>
+              </div>
+              <button type="button" class="info-action">Edit <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg></button>
+            </div>
+            <div class="info-row">
+              <div class="info-field">
+                <label for="phone">Phone Number</label>
+                <input id="phone" type="tel" value="+60 12-345 6789" readonly>
+              </div>
+              <button type="button" class="info-action">Edit <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg></button>
+            </div>
+            <div class="info-row">
+              <div class="info-field">
+                <label for="bio">Bio</label>
+                <textarea id="bio" rows="3" readonly>Story seeker who enjoys late-night chapters.</textarea>
+              </div>
+              <button type="button" class="info-action">Edit <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg></button>
+            </div>
+          </div>
+        </section>
+        <section class="account-card" aria-labelledby="account-info-title">
+          <h2 id="account-info-title">Account Information</h2>
+          <div class="account-form">
+            <div class="info-row">
+              <div class="info-field">
+                <label for="username">Username</label>
+                <input id="username" type="text" value="random_reader">
+              </div>
+              <button type="button" class="info-action">Edit <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg></button>
+            </div>
+            <div class="info-row">
+              <div class="info-field">
+                <label for="password">Password</label>
+                <input id="password" type="password" value="password123">
+              </div>
+              <button type="button" class="info-action">Change <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg></button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <h2>Novelle</h2>
+        <p>Every Story Begins Here.</p>
+      </div>
+      <nav class="site-footer__links" aria-label="Footer navigation">
+        <a href="#">About</a>
+        <a href="#">Help</a>
+        <a href="#">Privacy</a>
+        <a href="#">Contact</a>
+      </nav>
+      <p class="site-footer__copyright">© 2026 Novelle. All rights reserved.</p>
+    </div>
+  </footer>
+  <div class="checkout-overlay" role="dialog" aria-modal="true" aria-labelledby="checkout-overlay-title" aria-hidden="true">
+    <div class="overlay-panel">
+      <div class="overlay-body">
+        <h2 id="checkout-overlay-title">Thank you for your purchase!</h2>
+        <p>Your next adventure awaits.</p>
+      </div>
+      <button type="button" class="overlay-close" aria-label="Close checkout confirmation">OK</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
